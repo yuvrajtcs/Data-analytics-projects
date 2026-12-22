@@ -14,4 +14,4 @@ Five practical, AI-assisted case studies using synthetic datasets to demonstrate
 
 These are educational portfolio case studies, not work performed for employers or real customer records. All data and trading outcomes are synthetic. Power BI model notes are provided where applicable; native PBIX files are not included. Review and reproduce the analyses before presenting them.
 
-[Portfolio website](https://yuvrajtcs.github.io/Data-analytics-portfolio-/)
+[Portfolio website](https://yuvrajtcs.github.io/Data-analytics-projects/)
