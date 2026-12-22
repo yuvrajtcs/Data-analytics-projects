@@ -1,0 +1,59 @@
+{
+  "metrics": [
+    [
+      "Orders",
+      "1,600"
+    ],
+    [
+      "Active customers",
+      "443"
+    ],
+    [
+      "Net sales",
+      "\u20b981.16L"
+    ],
+    [
+      "Repeat customer rate",
+      "90.1%"
+    ]
+  ],
+  "insights": [
+    "Champions generates 45.5% of revenue in the simulated dataset.",
+    "399 of 443 purchasing customers placed more than one order in 2025.",
+    "Use segment-specific retention or reactivation tests; segment thresholds are illustrative."
+  ],
+  "table": {
+    "headers": [
+      "Segment",
+      "Customers",
+      "Orders",
+      "Revenue (\u20b9)"
+    ],
+    "rows": [
+      [
+        "Champions",
+        124,
+        667,
+        "3,694,654"
+      ],
+      [
+        "Developing",
+        218,
+        729,
+        "3,370,610"
+      ],
+      [
+        "At risk",
+        77,
+        180,
+        "932,623"
+      ],
+      [
+        "One-time",
+        24,
+        24,
+        "118,324"
+      ]
+    ]
+  }
+}

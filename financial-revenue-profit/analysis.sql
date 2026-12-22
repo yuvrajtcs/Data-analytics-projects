@@ -1,0 +1,4 @@
+DROP VIEW IF EXISTS monthly_financials;
+DROP VIEW IF EXISTS business_line_financials;
+CREATE VIEW monthly_financials AS SELECT substr(date,1,7) AS month,SUM(revenue_inr) AS revenue,SUM(cogs_inr) AS cogs,SUM(allocated_opex_inr) AS opex,SUM(revenue_inr-cogs_inr) AS gross_profit,SUM(revenue_inr-cogs_inr-allocated_opex_inr) AS operating_profit,SUM(revenue_inr-cogs_inr-allocated_opex_inr)/NULLIF(SUM(revenue_inr),0) AS operating_margin FROM transactions GROUP BY substr(date,1,7);
+CREATE VIEW business_line_financials AS SELECT business_line,SUM(revenue_inr) AS revenue,SUM(cogs_inr) AS cogs,SUM(allocated_opex_inr) AS opex,SUM(revenue_inr-cogs_inr) AS gross_profit,SUM(revenue_inr-cogs_inr-allocated_opex_inr) AS operating_profit,SUM(revenue_inr-cogs_inr-allocated_opex_inr)/NULLIF(SUM(revenue_inr),0) AS operating_margin FROM transactions GROUP BY business_line;

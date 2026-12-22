@@ -1,0 +1,59 @@
+{
+  "metrics": [
+    [
+      "Simulated trades",
+      "300"
+    ],
+    [
+      "Win rate",
+      "48.7%"
+    ],
+    [
+      "Net P&L",
+      "$4,870.02"
+    ],
+    [
+      "Max drawdown",
+      "5.9%"
+    ]
+  ],
+  "insights": [
+    "Profit factor (positive net P&L divided by absolute negative net P&L): 1.57.",
+    "Ending simulated equity: $14,870.02, starting equity $10,000. Fees are included in net P&L.",
+    "This is an illustrative journal analysis, not actual trades, a strategy backtest or investment advice."
+  ],
+  "table": {
+    "headers": [
+      "Currency pair",
+      "Trades",
+      "Win rate",
+      "Net P&L (USD)"
+    ],
+    "rows": [
+      [
+        "AUD/USD",
+        87,
+        "43.7%",
+        "1,016.91"
+      ],
+      [
+        "EUR/USD",
+        81,
+        "44.4%",
+        "398.57"
+      ],
+      [
+        "GBP/USD",
+        70,
+        "50.0%",
+        "1,305.64"
+      ],
+      [
+        "USD/JPY",
+        62,
+        "59.7%",
+        "2,148.90"
+      ]
+    ]
+  }
+}

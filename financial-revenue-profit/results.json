@@ -1,0 +1,59 @@
+{
+  "metrics": [
+    [
+      "Revenue",
+      "\u20b9163.00L"
+    ],
+    [
+      "Gross profit",
+      "\u20b967.38L"
+    ],
+    [
+      "Operating profit",
+      "\u20b949.49L"
+    ],
+    [
+      "Operating margin",
+      "30.4%"
+    ]
+  ],
+  "insights": [
+    "Software has the highest operating margin (47.0%) versus Hardware (12.4%).",
+    "Gross profit = revenue less COGS; operating profit deducts allocated operating expenses. No interest or taxes are modelled.",
+    "Review direct costs and expense allocation in low-margin lines before changing pricing or resource allocation."
+  ],
+  "table": {
+    "headers": [
+      "Business line",
+      "Revenue (\u20b9)",
+      "Operating profit (\u20b9)",
+      "Operating margin"
+    ],
+    "rows": [
+      [
+        "Services",
+        "5,146,402",
+        "1,316,260",
+        "25.6%"
+      ],
+      [
+        "Software",
+        "4,887,737",
+        "2,298,030",
+        "47.0%"
+      ],
+      [
+        "Hardware",
+        "3,755,524",
+        "464,122",
+        "12.4%"
+      ],
+      [
+        "Support",
+        "2,510,835",
+        "870,607",
+        "34.7%"
+      ]
+    ]
+  }
+}

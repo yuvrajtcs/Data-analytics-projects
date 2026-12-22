@@ -1,0 +1,65 @@
+{
+  "metrics": [
+    [
+      "Employees",
+      "900"
+    ],
+    [
+      "Exits",
+      "170"
+    ],
+    [
+      "Attrition rate",
+      "18.9%"
+    ],
+    [
+      "Highest-rate department",
+      "Sales"
+    ]
+  ],
+  "insights": [
+    "Sales has the highest simulated attrition rate (23.3%; 236 employees).",
+    "Overtime group: 27.2% vs 15.8% without overtime; this is association, not causation.",
+    "Investigate workload, early-tenure support and satisfaction before selecting a retention intervention."
+  ],
+  "table": {
+    "headers": [
+      "Department",
+      "Employees",
+      "Exits",
+      "Attrition rate"
+    ],
+    "rows": [
+      [
+        "Engineering",
+        295,
+        67,
+        "22.7%"
+      ],
+      [
+        "Finance",
+        86,
+        16,
+        "18.6%"
+      ],
+      [
+        "HR",
+        83,
+        9,
+        "10.8%"
+      ],
+      [
+        "Operations",
+        200,
+        23,
+        "11.5%"
+      ],
+      [
+        "Sales",
+        236,
+        55,
+        "23.3%"
+      ]
+    ]
+  }
+}

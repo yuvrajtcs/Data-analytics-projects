@@ -1,0 +1,444 @@
+customer_id,region,recency_days,frequency,monetary,segment
+C0239,West,111,8,57395,Developing
+C0035,East,57,7,55637,Champions
+C0294,North,23,8,53688,Champions
+C0342,South,56,7,52139,Champions
+C0250,East,28,7,47398,Champions
+C0389,North,21,6,47102,Champions
+C0051,South,5,9,46166,Champions
+C0123,South,29,7,44875,Champions
+C0425,West,31,7,44290,Champions
+C0149,North,88,6,43865,Champions
+C0411,North,67,7,42748,Champions
+C0027,West,3,6,42254,Champions
+C0403,East,6,7,42137,Champions
+C0410,West,41,8,41469,Champions
+C0047,West,94,6,41416,Developing
+C0012,East,16,8,40664,Champions
+C0193,East,38,7,40023,Champions
+C0229,West,91,7,39856,Developing
+C0373,North,58,6,39673,Champions
+C0062,South,46,5,39060,Champions
+C0109,East,15,6,39015,Champions
+C0055,South,10,7,38674,Champions
+C0188,West,26,6,38136,Champions
+C0336,West,9,5,37824,Champions
+C0015,West,49,6,37751,Champions
+C0417,East,125,6,37576,Developing
+C0313,North,211,6,37415,At risk
+C0170,East,61,7,37050,Champions
+C0424,East,88,7,36743,Champions
+C0009,West,28,5,36483,Champions
+C0013,West,126,5,36174,Developing
+C0421,East,41,6,35380,Champions
+C0187,South,64,6,35140,Champions
+C0081,West,42,6,34954,Champions
+C0296,North,108,8,34763,Developing
+C0069,South,1,5,34721,Champions
+C0418,West,88,5,34662,Champions
+C0023,North,22,8,34648,Champions
+C0321,North,4,7,34648,Champions
+C0222,East,8,4,34324,Champions
+C0146,North,111,4,34159,Developing
+C0365,West,117,5,34111,Developing
+C0156,North,26,5,34096,Champions
+C0054,East,3,7,34087,Champions
+C0215,East,63,6,33984,Champions
+C0243,South,161,4,33972,Developing
+C0323,East,96,4,33735,Developing
+C0099,North,41,7,33372,Champions
+C0135,South,255,5,33202,At risk
+C0324,North,93,5,32812,Developing
+C0218,East,18,6,32782,Champions
+C0032,North,43,5,32510,Champions
+C0371,West,34,5,32222,Champions
+C0357,West,63,6,32207,Champions
+C0311,West,36,5,32172,Champions
+C0005,South,71,5,31386,Champions
+C0147,West,62,7,31284,Champions
+C0152,East,49,5,31278,Champions
+C0448,West,29,5,31233,Champions
+C0169,West,117,4,31093,Developing
+C0039,North,78,5,31020,Champions
+C0113,North,100,6,30973,Developing
+C0369,West,34,5,30906,Champions
+C0433,South,10,4,30684,Champions
+C0319,West,114,5,30638,Developing
+C0175,West,36,6,30595,Champions
+C0423,West,231,5,30283,At risk
+C0338,East,134,5,30050,Developing
+C0174,South,17,4,29921,Champions
+C0273,South,135,6,29658,Developing
+C0352,East,32,7,29558,Champions
+C0372,West,16,5,29488,Champions
+C0105,East,231,3,29452,At risk
+C0189,West,83,6,29429,Champions
+C0400,North,79,6,29326,Champions
+C0024,South,29,8,29222,Champions
+C0148,South,168,6,29067,Developing
+C0192,East,4,4,28950,Champions
+C0252,West,120,4,28829,Developing
+C0107,South,22,4,28530,Champions
+C0139,West,25,6,28316,Champions
+C0246,West,67,4,28228,Champions
+C0040,South,177,4,28138,Developing
+C0281,West,161,5,28124,Developing
+C0011,East,34,6,28045,Champions
+C0075,North,4,5,28033,Champions
+C0283,East,21,5,27999,Champions
+C0241,South,41,4,27541,Champions
+C0126,West,25,5,27295,Champions
+C0447,West,8,5,27197,Champions
+C0355,West,99,4,27155,Developing
+C0248,West,76,4,27133,Champions
+C0058,East,16,5,27120,Champions
+C0322,South,136,6,27060,Developing
+C0167,West,56,3,27028,Developing
+C0379,East,29,3,27005,Developing
+C0204,South,89,4,27004,Champions
+C0132,West,82,4,26940,Champions
+C0094,West,122,4,26903,Developing
+C0269,East,42,6,26794,Champions
+C0172,South,31,8,26696,Champions
+C0431,East,82,4,26446,Champions
+C0017,East,3,4,26219,Champions
+C0160,East,18,3,26213,Developing
+C0225,East,61,4,26176,Champions
+C0104,West,5,5,26147,Champions
+C0390,North,241,3,26105,At risk
+C0242,North,105,3,25983,Developing
+C0163,North,10,6,25970,Champions
+C0185,West,17,5,25909,Champions
+C0089,East,11,6,25890,Champions
+C0308,North,52,7,25842,Champions
+C0102,North,223,4,25799,At risk
+C0374,North,133,5,25795,Developing
+C0398,South,40,4,25791,Champions
+C0116,East,110,4,25586,Developing
+C0346,East,23,4,25571,Champions
+C0405,South,21,5,25390,Champions
+C0085,West,233,5,25292,At risk
+C0445,South,97,4,25127,Developing
+C0386,West,52,4,25100,Champions
+C0368,East,66,4,25047,Champions
+C0441,North,155,4,25044,Developing
+C0285,South,9,5,25041,Champions
+C0289,South,4,6,24962,Champions
+C0119,North,109,6,24849,Developing
+C0358,North,16,3,24842,Developing
+C0020,West,191,3,24750,At risk
+C0066,South,87,4,24746,Champions
+C0299,West,149,3,24580,Developing
+C0031,North,51,4,24429,Champions
+C0312,South,74,5,24419,Champions
+C0396,West,55,5,24354,Champions
+C0382,North,9,6,24257,Champions
+C0275,East,6,4,24252,Champions
+C0136,South,18,3,24051,Developing
+C0377,South,24,5,23962,Champions
+C0127,North,13,4,23911,Champions
+C0413,South,78,5,23847,Champions
+C0430,West,108,5,23653,Developing
+C0090,East,19,6,23610,Champions
+C0226,South,171,2,23553,Developing
+C0267,North,3,5,23476,Champions
+C0444,South,44,3,23346,Developing
+C0259,South,37,5,23245,Champions
+C0073,West,52,3,23025,Developing
+C0384,South,48,5,22870,Champions
+C0286,West,226,5,22869,At risk
+C0128,South,44,5,22693,Champions
+C0016,West,204,3,22570,At risk
+C0202,North,115,4,22552,Developing
+C0310,South,120,5,22425,Developing
+C0293,North,76,3,22384,Developing
+C0449,West,13,5,22362,Champions
+C0071,North,182,5,22237,At risk
+C0010,West,203,4,22103,At risk
+C0210,South,87,6,22069,Champions
+C0087,North,39,5,21897,Champions
+C0097,West,76,3,21829,Developing
+C0074,North,132,5,21812,Developing
+C0021,North,149,5,21759,Developing
+C0261,East,111,6,21687,Developing
+C0251,South,19,4,21596,Champions
+C0171,West,13,4,21595,Champions
+C0110,South,236,3,21444,At risk
+C0446,East,17,5,21231,Champions
+C0387,East,36,5,21188,Champions
+C0339,West,126,4,21088,Developing
+C0258,North,18,4,21018,Champions
+C0157,East,50,4,20930,Champions
+C0129,North,19,4,20901,Champions
+C0083,West,6,5,20742,Champions
+C0044,North,117,4,20713,Developing
+C0082,West,271,2,20704,At risk
+C0061,West,88,4,20694,Champions
+C0363,East,51,4,20315,Champions
+C0209,North,99,4,20229,Developing
+C0360,East,15,4,20126,Champions
+C0223,South,47,3,20040,Developing
+C0351,East,1,5,19962,Champions
+C0279,South,57,3,19880,Developing
+C0190,East,14,3,19815,Developing
+C0415,West,237,4,19340,At risk
+C0272,North,67,4,19293,Champions
+C0180,North,30,5,19193,Champions
+C0427,East,19,4,19002,Champions
+C0257,West,46,5,18993,Champions
+C0100,West,22,4,18983,Champions
+C0317,North,229,3,18868,At risk
+C0426,West,115,4,18770,Developing
+C0134,North,25,5,18695,Champions
+C0093,South,26,2,18687,Developing
+C0145,West,98,2,18644,Developing
+C0118,West,162,3,18611,Developing
+C0228,North,3,3,18566,Developing
+C0183,East,95,2,18390,Developing
+C0353,West,19,3,18220,Developing
+C0186,North,9,4,18199,Champions
+C0098,West,12,4,18174,Champions
+C0206,North,15,3,18116,Developing
+C0276,East,187,4,18009,At risk
+C0266,North,92,3,18006,Developing
+C0385,East,77,2,17876,Developing
+C0070,North,251,2,17862,At risk
+C0443,South,31,5,17836,Developing
+C0383,East,61,3,17629,Developing
+C0041,West,39,4,17575,Developing
+C0019,South,221,2,17529,At risk
+C0316,West,97,3,17361,Developing
+C0309,West,51,5,17313,Developing
+C0224,North,114,3,17269,Developing
+C0124,North,189,2,17171,At risk
+C0414,North,28,3,17076,Developing
+C0370,West,15,4,16812,Developing
+C0212,East,44,4,16728,Developing
+C0303,West,56,3,16725,Developing
+C0221,West,90,2,16703,Developing
+C0343,South,21,4,16633,Developing
+C0008,West,94,3,16567,Developing
+C0332,South,54,2,16551,Developing
+C0291,West,65,2,16502,Developing
+C0181,East,23,4,16403,Developing
+C0232,North,66,3,16403,Developing
+C0295,South,91,5,16388,Developing
+C0037,North,7,3,16311,Developing
+C0419,West,32,5,16182,Developing
+C0347,South,30,4,16027,Developing
+C0182,East,182,2,15990,At risk
+C0334,East,212,2,15982,At risk
+C0155,South,62,3,15954,Developing
+C0007,North,19,3,15940,Developing
+C0068,North,44,4,15910,Developing
+C0101,West,218,4,15886,At risk
+C0053,North,16,3,15800,Developing
+C0049,West,175,3,15789,Developing
+C0046,North,62,5,15766,Developing
+C0314,West,103,2,15712,Developing
+C0271,North,36,2,15511,Developing
+C0176,West,88,4,15482,Developing
+C0394,South,244,2,15352,At risk
+C0277,North,84,3,15267,Developing
+C0003,East,46,5,15213,Developing
+C0435,South,1,4,15213,Developing
+C0088,South,41,4,15182,Developing
+C0297,South,11,4,15158,Developing
+C0063,West,20,6,15043,Developing
+C0263,West,6,3,14983,Developing
+C0437,North,269,3,14901,At risk
+C0231,North,33,3,14876,Developing
+C0300,West,124,3,14786,Developing
+C0428,East,147,3,14729,Developing
+C0144,East,34,6,14726,Developing
+C0234,North,51,4,14614,Developing
+C0112,South,21,5,14612,Developing
+C0117,North,18,4,14439,Developing
+C0178,South,162,2,14439,Developing
+C0397,North,4,4,14438,Developing
+C0177,West,78,4,14338,Developing
+C0378,South,92,3,14310,Developing
+C0305,West,1,3,14225,Developing
+C0165,North,81,2,14010,Developing
+C0208,East,14,4,13897,Developing
+C0060,West,1,4,13744,Developing
+C0091,South,338,2,13635,At risk
+C0407,East,20,3,13535,Developing
+C0344,North,117,3,13524,Developing
+C0194,North,167,1,13468,One-time
+C0220,South,245,2,13352,At risk
+C0161,East,54,3,13333,Developing
+C0393,North,12,3,13223,Developing
+C0050,South,97,2,13220,Developing
+C0095,North,328,2,13078,At risk
+C0131,South,108,1,13076,One-time
+C0434,South,293,3,13056,At risk
+C0219,South,46,4,13026,Developing
+C0349,North,38,3,13024,Developing
+C0391,South,17,3,12930,Developing
+C0198,South,176,3,12921,Developing
+C0002,North,110,3,12793,Developing
+C0079,South,169,2,12763,Developing
+C0195,West,260,3,12744,At risk
+C0029,East,78,2,12615,Developing
+C0096,South,67,3,12613,Developing
+C0262,West,176,4,12599,Developing
+C0356,East,216,3,12596,At risk
+C0227,West,226,3,12568,At risk
+C0179,West,119,3,12546,Developing
+C0143,East,22,2,12510,Developing
+C0409,East,12,2,12424,Developing
+C0213,North,111,4,12342,Developing
+C0038,West,272,1,12148,At risk
+C0133,North,50,4,12134,Developing
+C0043,South,156,4,12061,Developing
+C0026,North,202,3,12034,At risk
+C0288,North,43,6,12019,Developing
+C0284,South,61,3,11924,Developing
+C0030,North,29,3,11908,Developing
+C0076,West,154,4,11879,Developing
+C0392,East,263,3,11874,At risk
+C0320,East,153,1,11680,One-time
+C0140,East,200,2,11584,At risk
+C0092,East,121,3,11418,Developing
+C0065,North,40,4,11412,Developing
+C0450,East,95,3,11409,Developing
+C0429,West,69,2,11392,Developing
+C0164,North,175,3,11388,Developing
+C0364,North,68,2,11319,Developing
+C0341,West,105,3,11250,Developing
+C0121,South,119,2,11230,Developing
+C0201,North,15,3,11230,Developing
+C0034,South,156,2,11182,Developing
+C0264,South,275,1,11108,At risk
+C0399,West,1,2,11051,Developing
+C0408,South,29,2,10961,Developing
+C0078,North,108,3,10902,Developing
+C0348,East,24,3,10894,Developing
+C0199,South,103,4,10859,Developing
+C0404,East,195,3,10852,At risk
+C0337,North,208,1,10696,At risk
+C0057,North,91,2,10670,Developing
+C0125,South,276,3,10528,At risk
+C0359,West,162,2,10398,Developing
+C0196,West,209,2,10384,At risk
+C0025,East,84,2,10340,Developing
+C0331,South,156,4,10323,Developing
+C0307,East,29,3,10309,Developing
+C0111,North,175,2,10262,Developing
+C0350,West,53,3,10208,Developing
+C0247,West,23,2,10158,Developing
+C0153,East,222,3,10144,At risk
+C0154,South,44,3,10065,Developing
+C0375,North,359,1,10017,At risk
+C0168,East,110,4,10007,Developing
+C0004,North,45,3,9797,Developing
+C0330,East,83,3,9772,Developing
+C0138,East,51,3,9751,Developing
+C0151,South,10,4,9743,Developing
+C0084,South,242,2,9456,At risk
+C0022,West,45,1,9436,One-time
+C0402,South,293,2,9394,At risk
+C0207,East,362,2,9380,At risk
+C0244,West,50,3,9221,Developing
+C0302,East,78,3,8916,Developing
+C0354,South,28,4,8906,Developing
+C0067,West,242,2,8871,At risk
+C0254,North,97,2,8834,Developing
+C0150,South,54,4,8832,Developing
+C0274,South,36,4,8745,Developing
+C0325,South,130,4,8603,Developing
+C0255,North,307,2,8597,At risk
+C0205,North,310,2,8592,At risk
+C0278,West,100,4,8513,Developing
+C0018,West,1,3,8259,Developing
+C0345,North,18,3,7897,Developing
+C0416,West,17,3,7713,Developing
+C0130,North,338,1,7620,At risk
+C0001,East,7,3,7593,Developing
+C0256,North,163,2,7570,Developing
+C0006,East,139,2,7563,Developing
+C0230,South,24,4,7557,Developing
+C0395,South,46,3,7474,Developing
+C0108,West,212,2,7436,At risk
+C0141,West,110,2,7368,Developing
+C0236,East,277,2,7282,At risk
+C0036,East,354,1,6963,At risk
+C0197,West,96,2,6845,Developing
+C0280,South,24,3,6828,Developing
+C0237,West,54,2,6812,Developing
+C0233,North,70,1,6736,One-time
+C0361,West,139,1,6728,One-time
+C0240,South,179,2,6630,Developing
+C0214,West,242,2,6602,At risk
+C0287,West,114,1,6594,One-time
+C0253,East,172,3,6513,Developing
+C0103,East,100,2,6478,Developing
+C0412,East,92,1,6435,One-time
+C0080,West,56,1,6392,One-time
+C0436,North,280,3,6384,At risk
+C0245,West,2,2,6283,Developing
+C0114,East,38,2,6246,Developing
+C0122,North,242,2,6024,At risk
+C0440,South,87,3,5986,Developing
+C0028,North,141,3,5947,Developing
+C0072,North,11,4,5846,Developing
+C0235,South,2,2,5820,Developing
+C0432,West,77,2,5696,Developing
+C0318,West,189,2,5662,At risk
+C0333,East,357,1,5654,At risk
+C0362,South,186,2,5609,At risk
+C0265,West,80,2,5589,Developing
+C0217,West,252,2,5530,At risk
+C0120,East,231,1,5516,At risk
+C0315,South,73,2,5513,Developing
+C0166,West,13,3,5430,Developing
+C0191,West,99,2,5425,Developing
+C0249,West,19,2,5412,Developing
+C0420,North,160,2,5370,Developing
+C0260,South,146,2,5273,Developing
+C0376,West,112,2,5261,Developing
+C0203,North,265,2,5063,At risk
+C0173,East,14,2,4968,Developing
+C0184,West,148,2,4911,Developing
+C0216,West,4,2,4869,Developing
+C0388,North,252,2,4803,At risk
+C0270,North,116,1,4514,One-time
+C0064,West,38,2,4303,Developing
+C0335,East,32,2,4183,Developing
+C0059,West,105,1,4140,One-time
+C0282,North,172,1,4124,One-time
+C0438,East,8,2,4071,Developing
+C0298,South,34,3,3991,Developing
+C0328,South,43,2,3906,Developing
+C0292,East,206,2,3818,At risk
+C0238,East,123,1,3738,One-time
+C0366,West,3,2,3712,Developing
+C0327,West,114,2,3711,Developing
+C0086,North,46,2,3683,Developing
+C0380,North,87,1,3414,One-time
+C0158,South,99,1,3333,One-time
+C0367,West,26,2,3098,Developing
+C0159,West,354,2,3090,At risk
+C0033,East,186,1,3068,At risk
+C0340,South,200,1,3056,At risk
+C0439,East,207,1,2960,At risk
+C0045,South,137,1,2730,One-time
+C0422,South,107,1,2603,One-time
+C0042,South,46,1,2560,One-time
+C0077,South,121,1,2443,One-time
+C0056,East,41,2,2335,Developing
+C0329,West,273,1,2052,At risk
+C0162,West,290,1,2006,At risk
+C0048,East,286,1,1938,At risk
+C0142,West,269,1,1571,At risk
+C0200,East,244,1,1430,At risk
+C0301,East,101,1,1407,One-time
+C0290,South,351,1,1343,At risk
+C0381,East,210,1,922,At risk
+C0211,East,199,1,911,At risk
+C0306,South,48,1,898,One-time
+C0052,North,123,1,896,One-time
+C0442,South,311,1,507,At risk
+C0326,North,88,1,493,One-time
+C0268,North,42,1,486,One-time
