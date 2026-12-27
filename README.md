@@ -1,4 +1,4 @@
-# Yuvraj Singh Chandel | Data Analytics Portfolio
+# Yuvraj Singh Chandel | Data Analytics & Business Operations Portfolio
 
 Five practical, AI-assisted case studies using synthetic datasets to demonstrate business analysis, Excel, SQL and Python. Each folder contains its own documentation, source data and analysis outputs.
 
@@ -9,6 +9,10 @@ Five practical, AI-assisted case studies using synthetic datasets to demonstrate
 | [E-commerce Customer Analysis](ecommerce-customer-analysis/) | SQL, Python, RFM segmentation, SQLite |
 | [Forex Trading Performance](forex-trading-performance/) | Python, simulated trade journal, risk and performance metrics |
 | [Financial Revenue & Profit](financial-revenue-profit/) | SQL, Python, revenue, margins and financial reporting |
+
+## Business operations case studies
+
+[Three business operations assessment case studies](business-operations/) covering school onboarding and vendor coordination, AI-assisted founder operations, and process improvement and incident management. The public summaries use fictional scenarios and do not represent employment or live client work.
 
 ## About these projects
 
